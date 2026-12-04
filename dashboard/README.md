@@ -1,10 +1,39 @@
-# Dashboard publication notes
+# WELL — Power BI dashboard gallery
 
-Add authorised aggregate-only screenshots of the five Power BI pages after checking visible tables, tooltips, filters and identifiers:
-- 01-executive-overview.png
-- 02-mental-health-wellbeing.png
-- 03-remote-work-effectiveness.png
-- 04-productivity-support.png
-- 05-management-insights.png
+Five original screenshots of the completed workforce analytics dashboard, with the visible workforce filters set to All. These static previews do not include employee-level records or provide interactive access to the underlying model.
 
-Reset filters, remove editing chrome and review small cells before export. Do not include PBIX, employee-level exports or Publish to web links exposing the sensitive model. No screenshot included yet.
+## 01 — Executive Workforce Overview
+
+Workforce composition, headline wellbeing indicators and dynamic management insights.
+
+[![Executive Workforce Overview](01_Executive%20Workforce%20Overview.png)](01_Executive%20Workforce%20Overview.png)
+
+## 02 — Mental Health & Well-Being
+
+Reported mental health categories, stress, sleep, physical activity, social connection and resource access.
+
+[![Mental Health & Well-Being](02_Mental%20Health%20%26%20Well-Being.png)](02_Mental%20Health%20%26%20Well-Being.png)
+
+## 03 — Remote Work Effectiveness
+
+Working arrangements, satisfaction, workload, meetings and work-life balance.
+
+[![Remote Work Effectiveness](03_Remote%20Work%20Effectiveness.png)](03_Remote%20Work%20Effectiveness.png)
+
+## 04 — Productivity & Organisational Support
+
+Reported productivity outcomes, benchmark comparisons, support and exploratory factor analysis.
+
+[![Productivity & Organisational Support](04_Productivity%20%26%20Organisational%20Support.png)](04_Productivity%20%26%20Organisational%20Support.png)
+
+## 05 — Management Insights & Research Conclusions
+
+Primary hypotheses, model discrimination, sensitivity populations and proposed management actions.
+
+[![Management Insights & Research Conclusions](05_Management%20Insights%20%26%20Research%20Conclusions.png)](05_Management%20Insights%20%26%20Research%20Conclusions.png)
+
+## Responsible sharing
+
+The PBIX file and employee-level data are withheld. Review permissions and disclosure risks before adding further materials. Screenshots may show Power BI selection or hover controls; findings are unchanged by those interface elements.
+
+[Return to project overview](../README.md)
