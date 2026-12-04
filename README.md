@@ -71,7 +71,37 @@ The local project uses SQL Server staging, a fact table and four dimensions. The
 | 04 — Productivity & Organisational Support | Productivity balance, support and exploratory factor comparisons |
 | 05 — Management Insights & Research Conclusions | Fixed research evidence, hypotheses, model diagnostics, sensitivity and actions |
 
-Dashboard images and full model files are not included in this starter package. See [dashboard publication notes](dashboard/README.md).
+The following five original dashboard screenshots show the full-study view. These are static previews; the interactive PBIX model is withheld for data protection. See the [dashboard gallery](dashboard/README.md) for the image index.
+
+### 01 — Executive Workforce Overview
+
+Workforce composition, headline wellbeing indicators and dynamic management insights.
+
+[![Executive Workforce Overview](dashboard/01_Executive%20Workforce%20Overview.png)](dashboard/01_Executive%20Workforce%20Overview.png)
+
+### 02 — Mental Health & Well-Being
+
+Reported mental health categories, stress, sleep, physical activity, social connection and resource access.
+
+[![Mental Health & Well-Being](dashboard/02_Mental%20Health%20%26%20Well-Being.png)](dashboard/02_Mental%20Health%20%26%20Well-Being.png)
+
+### 03 — Remote Work Effectiveness
+
+Working arrangements, satisfaction, workload, meetings and work-life balance.
+
+[![Remote Work Effectiveness](dashboard/03_Remote%20Work%20Effectiveness.png)](dashboard/03_Remote%20Work%20Effectiveness.png)
+
+### 04 — Productivity & Organisational Support
+
+Reported productivity outcomes, benchmark comparisons, support and exploratory factor analysis.
+
+[![Productivity & Organisational Support](dashboard/04_Productivity%20%26%20Organisational%20Support.png)](dashboard/04_Productivity%20%26%20Organisational%20Support.png)
+
+### 05 — Management Insights & Research Conclusions
+
+Primary hypotheses, model discrimination, sensitivity populations and proposed management actions.
+
+[![Management Insights & Research Conclusions](dashboard/05_Management%20Insights%20%26%20Research%20Conclusions.png)](dashboard/05_Management%20Insights%20%26%20Research%20Conclusions.png)
 
 ## Management recommendations
 
