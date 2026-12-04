@@ -1,0 +1,4 @@
+Binomial GLM outcome,A: holdout AUC,D: holdout AUC
+M01 — Reported mental health,0.5154,0.5282
+M02 — Productivity decline,0.4824,0.4936
+M03 — Productivity decline / remote support (Remote and Hybrid),0.5133,0.5136

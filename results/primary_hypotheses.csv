@@ -1,0 +1,10 @@
+ID / relationship,Test,Raw p,Holm p,Effect
+H01 Location × mental health,χ²,0.5986,1.0000,V 0.0214
+H02 Location × stress,χ²,0.7500,1.0000,V 0.0139
+H03 Location × connection,KW,0.4948,1.0000,0.0000
+H04 Location × balance,KW,0.3080,1.0000,0.0001
+H05 Location × productivity,χ²,0.7081,1.0000,V 0.0147
+H06 Mental health × productivity,χ²,0.1106,0.8847,V 0.0322
+H07 Resource access × productivity,χ²,0.0434,0.3909,V 0.0354
+H08 Company support × productivity (Remote and Hybrid),χ²,0.3144,1.0000,V 0.0373
+H09 Hours × balance,Spearman,0.9702,1.0000,ρ 0.0005

@@ -1,0 +1,5 @@
+Population,Observations,Retention,Rejected H0
+A — Full workforce,5000,100.00%,0 / 9
+B — Nonnegative start,4685,93.70%,0 / 9
+C — Start age ≥16,3393,67.86%,0 / 9
+D — Start age ≥18,3171,63.42%,0 / 9
