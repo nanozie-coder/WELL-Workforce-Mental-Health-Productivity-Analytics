@@ -59,7 +59,7 @@ flowchart TD
     F --> I
 ```
 
-The local project uses SQL Server staging, a fact table and four dimensions. The exported semantic model metadata records 94 measures, 17 tables, 155 columns (including internal columns) and four unique active relationships. Fixed research evidence is isolated from interactive workforce filtering. The metadata review did not independently execute every measure or verify the final database backup.
+The local project uses SQL Server staging, a fact table and four dimensions. The exported semantic model metadata records 94 measures, 17 tables, 155 columns (including internal columns) and four unique active relationships. Fixed research evidence is isolated from interactive workforce filtering. The metadata review did not independently execute every measure. Subsequent technical closure verified the SQL Server backup and an actual restoration into a separate database, with all nine tested objects matching expected row counts and no DBCC errors reported. The five-page report and semantic model were also published to Power BI Service for personal research use, with scheduled refresh disabled and documented access-control limitations. See the [technical closure summary](docs/technical-closure.md).
 
 ## Dashboard pages
 
@@ -120,6 +120,7 @@ These five selected needs are ordered by observed prevalence, not causal importa
 ## Project evidence and repository contents
 
 - [Technical workflow and deliverable register](docs/technical-workflow.md)
+- [Technical validation, database recovery and deployment summary](docs/technical-closure.md)
 - [Aggregate outcome comparisons](results/work_arrangement_outcomes.csv)
 - [Primary hypothesis results](results/primary_hypotheses.csv)
 - [Sensitivity populations](results/sensitivity_populations.csv)
